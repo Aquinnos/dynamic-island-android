@@ -10,6 +10,9 @@ import com.example.dynamicisland.state.IslandStateManager
 class FlashlightController(
     context: Context,
     private val stateManager: IslandStateManager,
+    // Wylaczony modul latarki nie publikuje wlaczenia; wylaczenie zawsze czysci stan.
+    // Bramka chroni tez przed callbackiem sprzed unregisterTorchCallback.
+    private val isEnabled: () -> Boolean = { true },
 ) {
 
     private val cameraManager = context.getSystemService(CameraManager::class.java)
@@ -19,6 +22,7 @@ class FlashlightController(
     private val torchCallback = object : CameraManager.TorchCallback() {
         override fun onTorchModeChanged(cameraId: String, enabled: Boolean) {
             if (enabled) {
+                if (!isEnabled()) return
                 torchCameraId = cameraId
                 stateManager.setFlashlight(true)
             } else if (cameraId == torchCameraId) {

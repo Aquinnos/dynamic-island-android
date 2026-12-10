@@ -2,6 +2,21 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Bluetooth: na API 31+ wymagany BLUETOOTH_CONNECT, starsze systemy uzywaja starego BLUETOOTH -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- Android 11+ (API 30) package visibility: bez tego queryIntentActivities nie widzi
+         zainstalowanych aplikacji. Filtr LAUNCHER wystarcza do listy wyciszen powiadomien,
+         wiec QUERY_ALL_PACKAGES nie jest potrzebne. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
 
     <application
         android:name=".App"

@@ -18,7 +18,13 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // R8: mniejszy APK, szybszy start i mniejsze zuzycie RAM (usuniete klasy i zasoby)
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
         }
     }
 

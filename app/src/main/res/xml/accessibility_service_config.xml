@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Serwis nie czyta zadnych zdarzen (onAccessibilityEvent = Unit): interesuje go tylko
+     TYPE_ACCESSIBILITY_OVERLAY. Bez accessibilityEventTypes i notificationTimeout system
+     nie budzi procesu przez Binder przy kazdej zmianie okna w innych aplikacjach. -->
 <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
-    android:accessibilityEventTypes="typeWindowStateChanged"
     android:accessibilityFeedbackType="feedbackGeneric"
     android:accessibilityFlags="flagDefault"
     android:canRetrieveWindowContent="false"
     android:description="@string/accessibility_service_description"
-    android:notificationTimeout="100"
     android:settingsActivity="com.example.dynamicisland.ui.setup.MainActivity" />
