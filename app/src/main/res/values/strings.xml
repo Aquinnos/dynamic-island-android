@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_service_description">Draws the Dynamic Island overlay above the camera cutout and other apps. No screen content is read.</string>
+
+    <string name="setup_title">Dynamic Island setup</string>
+    <string name="permissions_section">Permissions</string>
+    <string name="permission_accessibility">Accessibility service</string>
+    <string name="permission_accessibility_hint">Required to draw the island over the camera cutout.</string>
+    <string name="permission_notifications">Notification access</string>
+    <string name="permission_notifications_hint">Required for notifications and media controls.</string>
+    <string name="permission_battery">Ignore battery optimization</string>
+    <string name="permission_battery_hint">Optional. Keeps the service alive in the background.</string>
+    <string name="status_active">Active</string>
+    <string name="status_inactive">Inactive</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="calibration_section">Island calibration</string>
+    <string name="offset_x">Horizontal offset</string>
+    <string name="offset_y">Vertical offset</string>
+    <string name="width_scale">Width scale</string>
+    <string name="value_dp">%1$.0f dp</string>
+    <string name="value_percent">%1$.0f%%</string>
+
+    <string name="test_section">Tests (temporary)</string>
+    <string name="simulate_notification">Simulate notification</string>
+    <string name="simulate_music_start">Simulate music</string>
+    <string name="simulate_music_stop">Hide music</string>
+    <string name="simulate_flashlight_start">Simulate flashlight</string>
+    <string name="simulate_flashlight_stop">Hide flashlight</string>
+    <string name="test_notification_title">Test message</string>
+    <string name="test_notification_text">This is a simulated notification.</string>
+
+    <string name="island_music_label">Music</string>
+    <string name="island_flashlight_label">Flashlight</string>
+    <string name="island_flashlight_on">Flashlight is on</string>
+    <string name="island_flashlight_indicator">ON</string>
+    <string name="island_flashlight_off_button">Turn off flashlight</string>
+    <string name="island_music_previous">Previous track</string>
+    <string name="island_music_play_pause">Play or pause</string>
+    <string name="island_music_next">Next track</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_service_description">Rysuje wyspę Dynamic Island nad wycięciem aparatu i innymi aplikacjami. Nie odczytuje treści ekranu.</string>
+
+    <string name="setup_title">Konfiguracja Dynamic Island</string>
+    <string name="permissions_section">Uprawnienia</string>
+    <string name="permission_accessibility">Usługa ułatwień dostępu</string>
+    <string name="permission_accessibility_hint">Wymagana do rysowania wyspy nad wycięciem aparatu.</string>
+    <string name="permission_notifications">Dostęp do powiadomień</string>
+    <string name="permission_notifications_hint">Wymagany do powiadomień i sterowania mediami.</string>
+    <string name="permission_battery">Ignorowanie optymalizacji baterii</string>
+    <string name="permission_battery_hint">Opcjonalne. Zapobiega ubijaniu serwisu w tle.</string>
+    <string name="status_active">Aktywne</string>
+    <string name="status_inactive">Nieaktywne</string>
+    <string name="open_settings">Otwórz ustawienia</string>
+
+    <string name="calibration_section">Kalibracja wyspy</string>
+    <string name="offset_x">Przesunięcie poziome</string>
+    <string name="offset_y">Przesunięcie pionowe</string>
+    <string name="width_scale">Skala szerokości</string>
+    <string name="value_dp">%1$.0f dp</string>
+    <string name="value_percent">%1$.0f%%</string>
+
+    <string name="test_section">Testy (tymczasowe)</string>
+    <string name="simulate_notification">Symuluj powiadomienie</string>
+    <string name="simulate_music_start">Symuluj muzykę</string>
+    <string name="simulate_music_stop">Ukryj muzykę</string>
+    <string name="simulate_flashlight_start">Symuluj latarkę</string>
+    <string name="simulate_flashlight_stop">Ukryj latarkę</string>
+    <string name="test_notification_title">Wiadomość testowa</string>
+    <string name="test_notification_text">To jest symulowane powiadomienie.</string>
+
+    <string name="island_music_label">Muzyka</string>
+    <string name="island_flashlight_label">Latarka</string>
+    <string name="island_flashlight_on">Latarka włączona</string>
+    <string name="island_flashlight_indicator">WŁ.</string>
+    <string name="island_flashlight_off_button">Wyłącz latarkę</string>
+    <string name="island_music_previous">Poprzedni utwór</string>
+    <string name="island_music_play_pause">Odtwórz lub wstrzymaj</string>
+    <string name="island_music_next">Następny utwór</string>
+</resources>
